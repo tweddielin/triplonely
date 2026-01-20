@@ -25,7 +25,7 @@ export default function Home() {
         </div>
 
         <h1 className="text-6xl md:text-8xl font-bold tracking-tighter mb-4 bg-gradient-to-b from-white to-white/60 bg-clip-text text-transparent">
-          TRIP * LONELY
+          TRIP。LONELY
         </h1>
         
         <p className="text-lg md:text-xl text-white/60 mb-12 tracking-wide">
